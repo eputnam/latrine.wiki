@@ -1,0 +1,18 @@
+# What's important to Sisters?
+- Person-to-Person communication/sharing important information
+- Locations of things
+
+# Goals
+- usable, working web app
+- By May/June?
+
+# Tech Stack
+- postgres
+- django
+- react
+
+# Action Items:
+1. Set up Slack
+1. Set up Github
+1. Set up next meeting/follow up email
+1. Combine potential projects
